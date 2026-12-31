@@ -3,8 +3,7 @@
 A simple and interactive Tic-Tac-Toe game built using **HTML, CSS, and JavaScript**.
 
 ## 🚀 Live Demo
-[Play Tic-Tac-Toe](YOUR_LIVE_DEMO_LINK)
-
+[🚀 Play Tic-Tac-Toe](https://sumitvishw18.github.io/Tic-Tac-Toe-Game/)
 ## ✨ Features
 - Two-player gameplay (O and X).
 - Automatic winner detection.
