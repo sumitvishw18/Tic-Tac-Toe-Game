@@ -49,7 +49,7 @@ const disabledBoxes = () => {
 const enableboxes = () => {
     for(let box of boxes) {
         box.disabled = false;
-        box.innertext="";
+        box.innerText = "";
     }
 };
 const showWinner = (winner) => {
